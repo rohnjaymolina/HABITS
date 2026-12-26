@@ -1,5 +1,343 @@
-*, *before::, *::after {
-   box-sizing: boarder box;
-   margin: 0;
-   padding: 0;
+
+/* =================================
+   1. GOOGLE FONTS
+================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Alkalami&family=Italianno&display=swap');
+
+
+/* =================================
+   2. COLOR VARIABLES
+================================= */
+
+:root {
+    --orange: #DD8316;
+    --pink: #FD8E92;
+    --gray: #D9D9D9;
+    --cream: #FFF8F0;
+    --dark: #35291F;
+    --white: #FFFFFF;
+}
+
+
+/* =================================
+   3. GENERAL SETTINGS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 30px;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--dark);
+    font-family: "Iosevka Charon", "Iosevka", monospace;
+    line-height: 1.7;
+}
+
+
+/* =================================
+   4. HEADER
+================================= */
+
+.header {
+    background-color: var(--orange);
+    color: var(--white);
+    text-align: center;
+    padding: 35px 20px 30px;
+}
+
+.header h1 {
+    font-family: "Alkalami", serif;
+    font-size: 128px;
+    font-weight: normal;
+    line-height: 1.2;
+    color: var(--white);
+}
+
+.header h4 {
+    font-family: "Italianno", cursive;
+    font-size: 38px;
+    font-weight: normal;
+    margin-top: -10px;
+    color: var(--white);
+}
+
+
+/* =================================
+   5. NAVIGATION BAR
+================================= */
+
+nav {
+    background-color: var(--orange);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 20px 10px;
+    border-top: 2px solid rgba(255, 255, 255, 0.35);
+    margin-top: 25px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--dark);
+    transform: translateY(-3px);
+}
+
+
+/* =================================
+   6. MAIN INTRODUCTION SECTION
+================================= */
+
+#understanding-the-power-of-habits {
+    background-color: var(--pink);
+    text-align: center;
+    padding: 65px 20px;
+}
+
+#understanding-the-power-of-habits h2 {
+    color: var(--white);
+}
+
+
+/* =================================
+   7. ALL CONTENT SECTIONS
+================================= */
+
+.content {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 45px;
+    background-color: var(--white);
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(53, 41, 31, 0.08);
+}
+
+
+/* =================================
+   8. HEADINGS
+================================= */
+
+h2 {
+    font-family: "Italianno", cursive;
+    font-size: 64px;
+    font-weight: normal;
+    color: var(--orange);
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+h3 {
+    font-family: "Alkalami", serif;
+    font-size: 30px;
+    font-weight: normal;
+    color: var(--pink);
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+
+/* =================================
+   9. PARAGRAPHS
+================================= */
+
+.content p {
+    font-size: 24px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 25px;
+}
+
+
+/* =================================
+   10. IMAGES
+================================= */
+
+.content img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 30px auto;
+    border-radius: 15px;
+    border: 5px solid var(--gray);
+}
+
+
+/* =================================
+   11. TYPES OF HABITS SECTION
+================================= */
+
+#types-of-habits {
+    background-color: #FFF0F0;
+}
+
+#types-of-habits h3 {
+    display: inline-block;
+    background-color: var(--white);
+    padding: 5px 20px;
+    border-radius: 10px;
+}
+
+
+/* =================================
+   12. HOW HABITS HELP US SECTION
+================================= */
+
+#how-habits-help-us {
+    background-color: #FFF4E5;
+}
+
+
+/* =================================
+   13. ABOUT US SECTION
+================================= */
+
+#about-us {
+    background-color: var(--gray);
+}
+
+
+/* =================================
+   14. CONTACT SECTION
+================================= */
+
+#contact {
+    background-color: var(--orange);
+    color: var(--white);
+    text-align: center;
+}
+
+#contact h2 {
+    color: var(--white);
+}
+
+#contact p {
+    text-align: center;
+    line-height: 2;
+}
+
+
+/* =================================
+   15. TABLET RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 768px) {
+
+    .header h1 {
+        font-size: 60px;
+    }
+
+    .header h4 {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    h2 {
+        font-size: 38px;
+    }
+
+    h3 {
+        font-size: 24px;
+    }
+
+    .content {
+        margin: 35px 20px;
+        padding: 30px;
+    }
+
+    .content p {
+        font-size: 17px;
+    }
+
+}
+
+
+/* =================================
+   16. MOBILE RESPONSIVENESS
+================================= */
+
+@media screen and (max-width: 480px) {
+
+    .header {
+        padding: 20px 10px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .header h4 {
+        font-size: 16px;
+        margin-top: 0;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 15px 10px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    #understanding-the-power-of-habits {
+        padding: 35px 15px;
+    }
+
+    h2 {
+        font-size: 16px;
+        margin-bottom: 18px;
+    }
+
+    h3 {
+        font-size: 20px;
+    }
+
+    .content {
+        margin: 20px 12px;
+        padding: 20px 15px;
+        border-radius: 12px;
+    }
+
+    .content p {
+        font-size: 14px;
+        line-height: 1.7;
+        text-align: left;
+    }
+
+    .content img {
+        width: 100%;
+        max-width: 300px;
+        height: auto;
+        margin: 20px auto;
+    }
+
+    #contact p {
+        font-size: 13px;
+    }
+
 }
